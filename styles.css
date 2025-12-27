@@ -1,0 +1,376 @@
+/* --------------------
+   CSS VARIABLES
+-------------------- */
+
+:root {
+  --navy: #0B1F3B;
+  --charcoal: #2B2B2B;
+  --gold: #B08D57;
+  --offwhite: #F5F7FA;
+  --gray: #D1D5DB;
+}
+
+/* --------------------
+   BASE STYLES
+-------------------- */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "IBM Plex Sans", system-ui, sans-serif;
+  color: var(--charcoal);
+  background-color: var(--offwhite);
+  line-height: 1.6;
+}
+
+/* --------------------
+   COVER
+-------------------- */
+
+.cover {
+  background: var(--navy);
+  color: white;
+  padding: 80px 24px;
+}
+
+.cover-inner {
+  max-width: 900px;
+  margin: auto;
+}
+
+.cover h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 18px;
+  opacity: 0.85;
+}
+
+/* --------------------
+   LAYOUT
+-------------------- */
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 64px 24px;
+}
+
+section {
+  margin-bottom: 72px;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--gray);
+  padding-bottom: 8px;
+}
+
+/* --------------------
+   LOGO CONCEPT
+-------------------- */
+
+.logo-concept {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.logo-mark {
+  font-size: 32px;
+  font-weight: 700;
+  border: 2px solid var(--charcoal);
+  padding: 24px;
+  text-align: center;
+}
+
+/* --------------------
+   COLORS
+-------------------- */
+
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 24px;
+}
+
+.color-card {
+  padding: 24px;
+  border: 1px solid var(--gray);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 140px;
+}
+
+.navy { background: var(--navy); color: white; }
+.charcoal { background: var(--charcoal); color: white; }
+.gold { background: var(--gold); color: white; }
+.offwhite { background: white; }
+
+/* --------------------
+   TYPOGRAPHY
+-------------------- */
+
+.type-sample h1 { font-size: 40px; }
+.type-sample h2 { font-size: 32px; }
+.type-sample h3 { font-size: 24px; }
+
+/* --------------------
+   GRID DEMO
+-------------------- */
+
+.grid-demo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.grid-demo div {
+  background: var(--gray);
+  height: 80px;
+}
+
+/* --------------------
+   BUTTONS
+-------------------- */
+
+button {
+  font-family: inherit;
+  padding: 12px 24px;
+  margin-right: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: var(--navy);
+  color: white;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 2px solid var(--navy);
+  color: var(--navy);
+}
+
+/* --------------------
+   FOOTER
+-------------------- */
+
+footer {
+  padding: 32px;
+  text-align: center;
+  background: #eaecef;
+  font-size: 14px;
+}
+
+/* --------------------
+   CASE STUDY HEADER
+-------------------- */
+
+.case-header {
+  background: var(--navy);
+  color: white;
+  padding: 64px 24px;
+}
+
+.case-header-inner {
+  max-width: 900px;
+  margin: auto;
+}
+
+.case-label {
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.case-subtitle {
+  font-size: 18px;
+  opacity: 0.85;
+}
+
+/* --------------------
+   META GRID
+-------------------- */
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+  padding: 24px;
+  border: 1px solid var(--gray);
+  background: white;
+}
+
+/* --------------------
+   BULLETS
+-------------------- */
+
+.bullet-list {
+  padding-left: 20px;
+}
+
+.bullet-list li {
+  margin-bottom: 8px;
+}
+
+/* --------------------
+   PROFESSIONAL NOTE
+-------------------- */
+
+.professional-note {
+  border-left: 4px solid var(--gold);
+  padding: 16px 24px;
+  background: #ffffff;
+  font-size: 14px;
+}
+
+/* --------------------
+   MEDIA BLOCKS
+-------------------- */
+
+.media-block {
+  margin: 32px 0;
+  background: white;
+  border: 1px solid var(--gray);
+}
+
+.media-block img {
+  width: 100%;
+  display: block;
+  filter: grayscale(100%);
+}
+
+.media-block.schematic img {
+  filter: none; /* schematics can remain clean */
+}
+
+figcaption {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid var(--gray);
+  background: #fafafa;
+}
+
+/* --------------------
+   MEDIA GRID
+-------------------- */
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.legend {
+  list-style: none;
+  padding: 0;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.legend-box {
+  width: 16px;
+  height: 16px;
+  margin-right: 12px;
+  border: 1px solid var(--charcoal);
+}
+
+.legend-box.power { background: #ccc; }
+.legend-box.ict { background: #aaa; }
+.legend-box.control { background: #888; }
+
+/* --------------------
+   MAIN NAVIGATION
+-------------------- */
+
+.main-nav {
+  background: white;
+  border-bottom: 1px solid var(--gray);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: auto;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-name {
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--navy);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: var(--charcoal);
+}
+
+.nav-links a:hover {
+  color: var(--navy);
+}
+
+/* --------------------
+   CASE STUDY INDEX
+-------------------- */
+
+.case-index {
+  display: grid;
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.case-item {
+  padding: 24px;
+  background: white;
+  border: 1px solid var(--gray);
+}
+
+.case-item h3 {
+  margin-top: 0;
+}
+
+.case-item a {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--navy);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.case-item a:hover {
+  border-bottom: 1px solid var(--navy);
+}
